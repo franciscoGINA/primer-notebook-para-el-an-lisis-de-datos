@@ -1,0 +1,16 @@
+
+# Archivos Word
+*.docx
+*.doc
+
+# Archivos temporales
+*.tmp
+
+# Cache Python
+__pycache__/
+*.pyc
+
+
+# Archivos sistema
+.DS_Store
+Thumbs.db
